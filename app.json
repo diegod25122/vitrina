@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Vitrina",
+    "slug": "vitrina-chat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "vitrina",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.diegocamacho.vitrina",
+      "edgeToEdgeEnabled": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.diegocamacho.vitrina"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#16133A",
+          "imageWidth": 160
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
